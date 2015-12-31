@@ -27,3 +27,4 @@ modelBuilder.Entity<B>.HasOptional<A>(b => b.A).WithMany(a => a.Bs);
 ```
 
 One case it gonna works is not define ForeignKey and set property name rather than default. But with this, the A1Id will not change because It's a normal property.
+Look for [Conventions-Code-First](http://blogs.msdn.com/b/efdesign/archive/2010/06/01/conventions-for-code-first.aspx) to automatic ForeignKey property name infer.
